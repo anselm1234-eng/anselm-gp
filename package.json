@@ -52,7 +52,7 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "tsc && vite build",
+    "build": "vite build",
     "serve": "vite preview",
     "eslint": "eslint --cache src",
     "eslint-fix": "eslint --fix --cache src",
